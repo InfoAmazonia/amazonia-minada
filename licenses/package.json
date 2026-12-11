@@ -24,7 +24,7 @@
   },
   "devDependencies": {
     "@types/mapbox__mapbox-sdk": "^0.6.2",
-    "nodemon": "^1.18.4"
+    "nodemon": "^3.1.14"
   },
   "scripts": {
     "production": "node  --no-warnings --experimental-modules ./src/index.mjs",
